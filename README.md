@@ -18,7 +18,6 @@
 \> on the competitive side:
     <br>&emsp; - mcp to the moon hackathon: 1st prize ($100)
     <br>&emsp; - kodekurrent s2: 1st runner up
-    <br>&emsp; - datavisualisation 2025 challenge: winner
 <br><br>
 
 
