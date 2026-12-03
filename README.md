@@ -1,58 +1,28 @@
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2500&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=70&lines=git+push+--force+(my+limits)"
-    alt="git push --force (my limits)"
-  />
-</p>
-<p align="center">
-  <b>Backend</b> • <b>AI & LLM's</b> • <b>Devops</b>
-</p>
+<img src="assets/banner.jpg" alt="banner" width="100%">
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
-<img src="https://i.pinimg.com/originals/b3/26/51/b326517cd8ca44b939a1bee41a7f103c.gif" width="100%"/>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
+<samp>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jainarjav80-sys/jainarjav80-sys/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jainarjav80-sys/jainarjav80-sys/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/jainarjav80-sys/jainarjav80-sys/output/github-snake.svg" />
-</picture>
+### hi there!
 
+\> i'm arjav, a software developer who builds backends, ai agents and dev tools
+<br><br>
+\> previously at:
+    <br>&emsp; - software dev intern at amio.ai
+    <br>&emsp; - shipped form-based auth in apicurio registry v3.3.2, [blog](https://www.apicur.io/blog/2026/10/19/form-based-authentication)
+<br><br>
+\> projects:
+    <br>&emsp; - [proctra](GITHUB_LINK): ai voice interviewer with proctoring (next.js, groq, whisper)
+    <br>&emsp; - [repointel](GITHUB_LINK): git risk analysis mcp server, 9 tools, runs 100% offline
+    <br>&emsp; - [guard-ai-coauthor](GITHUB_LINK): stops coding agents from sneaking in co-authored-by trailers
+<br><br>
+\> on the competitive side:
+    <br>&emsp; - mcp to the moon hackathon: 1st prize ($100)
+    <br>&emsp; - kodekurrent s2: 1st runner up
+    <br>&emsp; - datavisualisation 2025 challenge: winner
+<br><br>
+\> stack: typescript, python, java, node.js, next.js, spring boot, quarkus, fastapi, mysql, postgres, docker, mcp, ai agents (policies & guardrails)
+<br><br>
 
-  
- <h1 align="center"> Connect with Me </a></h1>
- <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
+<a href="https://www.linkedin.com/in/arjav-jain-9a5199328/" target="_blank">linkedin</a> | <a href="https://x.com/Arjav100" target="_blank">x</a> | <a href="mailto:jainarjav80@gmail.com" target="_blank">email</a>
 
-<p align="center">
-  <a href="https://linkedin.com/in/arjav-jain-9a5199328" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-  </a>
-  <a href="https://www.instagram.com/arjavj0in/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="45"/>
-  </a>
-</p>
-
-<br />
-<p align="center">
-<div align="center">
-
-
-
-
-</div>
-
-<br />
-
-<div align="center">
-  
-
-
-
-
-
+</samp>
