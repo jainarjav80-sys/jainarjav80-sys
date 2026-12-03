@@ -20,8 +20,7 @@
     <br>&emsp; - kodekurrent s2: 1st runner up
     <br>&emsp; - datavisualisation 2025 challenge: winner
 <br><br>
-\> stack: typescript, python, java, node.js, next.js, spring boot, quarkus, fastapi, mysql, postgres, docker, mcp, ai agents (policies & guardrails)
-<br><br>
+
 
 <a href="https://www.linkedin.com/in/arjav-jain-9a5199328/" target="_blank">linkedin</a> | <a href="https://x.com/Arjav100" target="_blank">x</a> | <a href="mailto:jainarjav80@gmail.com" target="_blank">email</a>
 
