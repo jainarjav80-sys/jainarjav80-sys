@@ -6,7 +6,7 @@
 
 \> i'm arjav, a software developer who builds backends, ai agents and dev tools
 <br><br>
-\> previously at:
+\> previously:
     <br>&emsp; - software dev intern at amio.ai
     <br>&emsp; - shipped form-based auth in apicurio registry v3.3.2, [blog](https://www.apicur.io/blog/2026/10/19/form-based-authentication)
 <br><br>
