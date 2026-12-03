@@ -2,9 +2,9 @@
 
 <samp>
 
-### hi there!
+### who am i
 
-\> i'm arjav, a software developer who builds backends, ai agents and dev tools
+\> arjav, a software developer who builds backends, ai agents and dev tools
 <br><br>
 \> a bit of my journey:
     <br>&emsp; - software dev intern at amio.ai
