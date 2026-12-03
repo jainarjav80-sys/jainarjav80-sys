@@ -6,7 +6,7 @@
 
 \> i'm arjav, a software developer who builds backends, ai agents and dev tools
 <br><br>
-\> previously:
+\> a bit of my journey:
     <br>&emsp; - software dev intern at amio.ai
     <br>&emsp; - shipped form-based auth in apicurio registry v3.3.2, [blog](https://www.apicur.io/blog/2026/10/19/form-based-authentication)
 <br><br>
@@ -15,7 +15,7 @@
     <br>&emsp; - [repointel](GITHUB_LINK): git risk analysis mcp server, 9 tools, runs 100% offline
     <br>&emsp; - [guard-ai-coauthor](GITHUB_LINK): stops coding agents from sneaking in co-authored-by trailers
 <br><br>
-\> on the competitive side:
+\> beyond building:
     <br>&emsp; - mcp to the moon hackathon: 1st prize ($100)
     <br>&emsp; - kodekurrent s2: 1st runner up
 <br><br>
