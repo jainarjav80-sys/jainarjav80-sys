@@ -2,7 +2,7 @@
 
 <samp>
 
-### who am i
+### $ whoami
 
 \> arjav, a software developer who builds backends, ai agents and dev tools
 <br><br>
