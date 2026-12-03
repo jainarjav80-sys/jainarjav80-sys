@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" alt="banner" width="100%">
+<img src="kilua.jpg" alt="banner" width="100%">
 
 <samp>
 
