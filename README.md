@@ -9,7 +9,7 @@
 \> a bit of my journey:
     <br>&emsp; - software dev intern at amio.ai
     <br>&emsp; - shipped form-based auth in apicurio registry v3.3.2, [blog](https://www.apicur.io/blog/2026/10/19/form-based-authentication)
-    <br>&emsp; - 10+ PRs merged across apicurio-registry, kubernetes-sigs and shopstr
+    <br>&emsp; - 10+ PRs merged across apicurio-registry, kubernetes-sigs, privateerproj and shopstr
 <br><br>
 \> projects:
     <br>&emsp; - [proctra](GITHUB_LINK): ai voice interviewer with proctoring (next.js, groq, whisper)
